@@ -15,6 +15,7 @@
   <script src="vendor/purify.js"></script>
   <script src="vendor/lucide.js"></script>
   <script src="shared.js"></script>
+  <link rel="stylesheet" href="cd/room.css">
 </head>
 <body>
   <div class="background-scene" id="background-scene" aria-hidden="true"></div>
@@ -49,11 +50,30 @@
       <button class="rail-button" id="background-next" aria-label="下一张背景" title="下一张背景" hidden><i data-lucide="skip-forward"></i></button>
     </aside>
   </main>
-  <footer class="site-footer"><span>© 2026 Zachy Notes</span><span class="footer-links"><span class="background-credit" id="background-credit" hidden><span id="background-credit-label">图源</span><a href="https://mjpro.ai/" target="_blank" rel="noopener noreferrer">MJ Pro.AI <span aria-hidden="true">↗</span></a><span class="footer-dot">·</span></span><a href="feed.xml">RSS</a><span class="footer-dot">·</span><a href="https://github.com/zachytong/zachytong.github.io" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><span class="background-return" id="background-return" hidden><span class="footer-dot" aria-hidden="true">·</span></span></span></footer>
+  <footer class="site-footer">
+    <span>© 2026 Zachy Notes</span>
+    <span class="footer-links">
+      <span class="footer-credits">
+        <span class="background-credit" id="background-credit" hidden>
+          <span id="background-credit-label">图源</span>
+          <a href="https://mjpro.ai/" target="_blank" rel="noopener noreferrer">MJ Pro.AI <span aria-hidden="true">↗</span></a>
+          <span class="footer-dot" aria-hidden="true">·</span>
+        </span>
+        <a href="https://blog.polebug.com/" target="_blank" rel="noopener noreferrer">Polebug <span aria-hidden="true">↗</span></a>
+      </span>
+      <span class="footer-dot" aria-hidden="true">·</span>
+      <span class="footer-resources">
+        <a href="feed.xml">RSS</a><span class="footer-dot" aria-hidden="true">·</span>
+        <a href="https://github.com/zachytong/zachytong.github.io" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <span class="background-return" id="background-return" hidden><span class="footer-dot" aria-hidden="true">·</span></span>
+      </span>
+    </span>
+  </footer>
   <dialog class="drawer" id="contents-dialog"><header><div><small id="drawer-kicker">CONTENTS</small><h2 id="drawer-title">目录</h2></div><button class="icon-button close-dialog" aria-label="关闭"><i data-lucide="x"></i></button></header><div class="drawer-content" id="contents-list"></div></dialog>
   <dialog class="search-dialog" id="search-dialog"><header><i data-lucide="search"></i><input id="search-input" type="search" placeholder="搜索文章、主题或关键词…" aria-label="搜索文章"><button class="icon-button close-dialog" aria-label="关闭"><i data-lucide="x"></i></button></header><div id="search-results" class="search-results"></div></dialog>
   <div class="toast" id="toast" role="status"></div>
   <script src="app.js"></script>
   <script src="backgrounds.js"></script>
+  <script type="module" data-cd-source="netease" src="cd/room.js"></script>
 </body>
 </html>
